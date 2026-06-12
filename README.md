@@ -21,18 +21,18 @@ uart_parser.h
     3. Two Valid Frames Back-to-Back
     4. Timeout Disabled (Checksum Error Demonstration)
 
-test1.c file
+test1.c file:
     contains the Test case-1
-Build in linux: ggcc -std=c99 -Wall -o test1 test1.c uart_praser.c
+    Build in linux: gcc -std=c99 -Wall -o test1 test1.c uart_praser.c
 
-test2.c file
+test2.c file:
     contains the Test case-2
-Build in linux: ggcc -std=c99 -Wall -o test2 test2.c uart_praser.c
+    Build in linux: gcc -std=c99 -Wall -o test2 test2.c uart_praser.c
 
-test3.c file
+test3.c file:
     contains the Test case-3 
-Build in linux: ggcc -std=c99 -Wall -o test3 test3.c uart_praser.c
+    Build in linux: gcc -std=c99 -Wall -o test3 test3.c uart_praser.c
 
-test4.c file
+test4.c file:
     contains the Test case-4
-Build in linux: ggcc -std=c99 -Wall -o test1 test1.c uart_praser.c
+    Build in linux: gcc -std=c99 -Wall -o test1 test1.c uart_praser.c
